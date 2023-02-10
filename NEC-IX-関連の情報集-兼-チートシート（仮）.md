@@ -5,7 +5,7 @@
 
 ## コマンドリファレンスリンク
 
-[コマンドリファレンスマニュアル](https://www.support.nec.co.jp/View.aspx?id=3170102594)
+[コマンドリファレンスマニュアル🔗](https://www.support.nec.co.jp/View.aspx?id=3170102594)
 
 ## 絶対覚えておくべき操作
 
@@ -13,8 +13,27 @@
   - `enable-config` 省略形：`en`
 
 ```
-Router # enable-config
-Router(config) # 
+Router# enable-config
+Enter configuration commands, one per line. End with CNTL/Z.
+Router(config)# 
 ```
+
+- コンフィグから抜ける
+  - `exit` ショートカット：[Ctrl] + [Z]
+
+```
+Router(config)# exit
+Router#
+```
+
+- admin ユーザーとパスワードの追加
+  - ユーザー名：`myname`
+  - パスワード：`mypassword`
+
+```
+Router(config)# username myname password plain 1 mypassword administrator
+```
+
+___
 
 ※随時加筆・修正します
