@@ -42,3 +42,4 @@ Router(config)# username myname password plain 1 mypassword administrator
 ___
 
 ※随時加筆・修正します
+<div align="right">_Edited by_ はるさめ@<a href="https://twitter.com/HarusameTech" rel="noopener noreferrer">HarusameTech</a></div>
