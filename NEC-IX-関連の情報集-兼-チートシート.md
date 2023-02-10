@@ -8,6 +8,7 @@
 ## 絶対覚えておくべき操作
 
 ### コンフィグに入る
+
 - `enable-config` 省略形：`en`
 - `configure terminal` 省略形：`con t` (Cisco IOS風の記述)
 
@@ -18,6 +19,7 @@ Router(config)#
 ```
 
 ### コンフィグから抜ける
+
 - `exit`
 - ショートカット：[Ctrl] + [Z] (むやみに使うのは推奨しない)
 
@@ -26,7 +28,19 @@ Router(config)# exit
 Router#
 ```
 
+### ルータの名前の変更
+
+- 付けたい名前：`IX2215`
+
+```
+Router(config)# hostname IX2215
+IX2215(config)#
+```
+
+この名前は SSH 等でコンソールに入ったときや、Web コンソールにアクセスした際に表示されます
+
 ### admin ユーザーとパスワードの追加
+
 - ユーザー名：`myname`
 - パスワード：`mypassword`
 
@@ -35,8 +49,34 @@ Router(config)# username myname password plain 1 mypassword administrator
 ```
 
 ### コンフィグの保存
-- `write memory` 省略: `wr m`
 
+- `write memory` 省略形： `wr m`
+
+```
+Router(config)# write memory
+Building configuration...
+% Warning: do NOT enter CNTL/Z while saving to avoid config corruption.
+Router(config)#
+```
+
+### 各種ログインを有効化する
+
+#### SSH
+```
+Router(config)# ssh-server ip enable
+```
+
+#### Telnet
+
+```
+Router(config)# telnet-server ip enable
+```
+
+#### Web コンソール
+
+```
+Router(config)# http-server ip enable
+```
 ___
 
 ※随時加筆・修正します
