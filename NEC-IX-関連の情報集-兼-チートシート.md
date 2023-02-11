@@ -72,7 +72,7 @@ Router(config)# ssh-server ip enable
 Router(config)# telnet-server ip enable
 ```
 
-#### Web コンソール
+#### Web UI
 
 ```
 Router(config)# http-server ip enable
