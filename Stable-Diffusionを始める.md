@@ -40,3 +40,19 @@ set COMMANDLINE_ARGS=--xformers
 ## 起動する
 
 `webui-user.bat`を起動する。
+
+### おすすめ設定
+
+#### Saving to a directory
+
+##### Directory name pattern
+
+ファイル出力先をモデルごとに変更してくれる
+
+```
+[model_name]/[date]
+```
+
+## 筆者リスト
+
+- mkaraki
